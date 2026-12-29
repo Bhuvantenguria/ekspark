@@ -1,0 +1,113 @@
+@import "tailwindcss";
+
+:root {
+  color-scheme: dark;
+  --bg: #0D1117;
+  --surface: #171E27;
+  --card: #11161D;
+  --ink: #F6F8FA;
+  --muted: #A0ADBC;
+  --line: #29323D;
+  --link: #00E6A0;
+  --brand: #00E6A0;
+  --brand-hover: #49F4BD;
+  --on-brand: #0D1117;
+  --tint: #11392F;
+  --reward: #FFDA36;
+  --danger: #FF858D;
+  --ask-text: #C4B6FF;
+  --ask-bg: rgba(173, 139, 255, 0.14);
+  --studied-text: #8ECEFF;
+  --studied-bg: rgba(101, 186, 255, 0.14);
+  --shadow-dock: 0 4px 36px rgba(0, 0, 0, 0.45);
+}
+
+:root[data-theme="light"] {
+  color-scheme: light;
+  --bg: #FFFFFF;
+  --surface: #F4F7FA;
+  --card: #FFFFFF;
+  --ink: #101721;
+  --muted: #536172;
+  --line: #E1E7EC;
+  --link: #007452;
+  --brand: #00E6A0;
+  --brand-hover: #00D192;
+  --on-brand: #0D1117;
+  --tint: #DCF9EE;
+  --reward: #825200;
+  --danger: #BB2440;
+  --ask-text: #6746A4;
+  --ask-bg: rgba(103, 70, 164, 0.11);
+  --studied-text: #176596;
+  --studied-bg: rgba(23, 101, 150, 0.11);
+  --shadow-dock: 0 8px 30px rgba(16, 23, 33, 0.14);
+}
+
+* {
+  box-sizing: border-box;
+}
+
+html,
+body {
+  background-color: var(--bg);
+  color: var(--ink);
+  font-family: var(--font-dm-sans), "DM Sans", system-ui, -apple-system, sans-serif;
+  min-height: 100%;
+  -webkit-font-smoothing: antialiased;
+  overflow-x: hidden;
+}
+
+:focus-visible {
+  outline: 3px solid var(--link);
+  outline-offset: 2px;
+}
+
+/* Custom subtle scrollbars */
+::-webkit-scrollbar {
+  width: 8px;
+  height: 8px;
+}
+::-webkit-scrollbar-track {
+  background: transparent;
+}
+::-webkit-scrollbar-thumb {
+  background: var(--line);
+  border-radius: 999px;
+}
+
+/* Reward Vault perforated ticket card */
+.prize-ticket {
+  border-radius: 18px;
+  position: relative;
+  overflow: hidden;
+  color: #101721;
+  box-shadow: 0 0 0 2px #101721;
+}
+
+.prize-ticket-notch {
+  position: absolute;
+  width: 22px;
+  height: 22px;
+  border-radius: 999px;
+  background: var(--bg);
+  top: 50%;
+  transform: translateY(-50%);
+}
+
+.prize-sticker {
+  box-shadow: 0 0 0 3px #ffffff, 2px 5px 0 2px #121820;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.01ms !important;
+    transition-duration: 0.01ms !important;
+  }
+}
+
+.tabular-nums {
+  font-variant-numeric: tabular-nums;
+}
